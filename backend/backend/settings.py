@@ -103,6 +103,7 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 #CORS_ALLOW_ALL_ORIGINS = True
+ALLOWED_HOSTS = ['*', 'student-management-api-6i4q.onrender.com']
 CORS_ALLOW_CREDENTIALS = True
 CORS_ALLOW_METHODS = [
     'DELETE',
