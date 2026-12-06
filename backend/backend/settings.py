@@ -115,6 +115,17 @@ CORS_ALLOW_HEADERS = ["*"]
 CSRF_TRUSTED_ORIGINS = ["http://localhost:5173",]
 CORS_ALLOWED_ORIGINS = ["http://localhost:5173",]
 
+CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_CREDENTIALS = True
+CORS_ALLOWED_ORIGINS = [
+    "https://student-management-indol-one.vercel.app",
+    "http://localhost:5173",
+]
+CSRF_TRUSTED_ORIGINS = [
+    "https://student-management-indol-one.vercel.app",
+    "https://student-management-api-6i4q.onrender.com",
+]
+
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
